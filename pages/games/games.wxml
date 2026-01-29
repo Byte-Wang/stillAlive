@@ -1,0 +1,70 @@
+<navigation-bar title="活着就打游戏" back="{{true}}" color="black" background="#FFF"></navigation-bar>
+<scroll-view class="scrollarea" scroll-y type="list">
+  <view class="container">
+    <!-- 页面标题 -->
+    <view class="page-header">
+      <text class="page-title">游戏大厅</text>
+      <text class="page-subtitle">活着就要开开心心！</text>
+    </view>
+
+    <!-- 游戏列表 -->
+    <view class="games-list">
+      <game-card 
+        icon="🔢" 
+        bg-color="#2196F3" 
+        name="1024" 
+        description="合并数字，挑战高分" 
+        game-id="1024"
+        bind:game-tap="handleGameTap"
+      ></game-card>
+      
+      <game-card 
+        icon="⚫⚪" 
+        bg-color="#4CAF50" 
+        name="五子棋" 
+        description="黑白对战，策略为王" 
+        game-id="gobang"
+        bind:game-tap="handleGameTap"
+      ></game-card>
+      
+      <game-card 
+        icon="🐑" 
+        bg-color="#FFC107" 
+        name="羊了个羊" 
+        description="消除方块，挑战通关" 
+        game-id="sheep"
+        bind:game-tap="handleGameTap"
+      ></game-card>
+    </view>
+
+    <!-- 游戏规则 -->
+    <view class="rules-section">
+      <text class="section-title">游戏规则</text>
+      <view class="rules-card">
+        <view class="rule-item">
+          <text class="rule-title">1024</text>
+          <text class="rule-content">通过上下左右滑动屏幕，将相同数字的方块合并，最终得到2048方块。</text>
+        </view>
+        <view class="rule-item">
+          <text class="rule-title">五子棋</text>
+          <text class="rule-content">黑白双方轮流落子，先在一条直线（横、竖、斜）上形成5个连续同色棋子的一方获胜。</text>
+        </view>
+        <view class="rule-item">
+          <text class="rule-title">羊了个羊</text>
+          <text class="rule-content">通过点击消除相同图案的方块，将所有方块消除即为通关。</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 游戏小贴士 -->
+    <view class="tips-section">
+      <view class="tips-card">
+        <text class="tips-icon">🎮</text>
+        <view class="tips-content">
+          <text class="tips-title">游戏小贴士</text>
+          <text class="tips-text">适度游戏益脑，沉迷游戏伤身，合理安排时间，享受健康生活。</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</scroll-view>

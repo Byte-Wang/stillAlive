@@ -1,0 +1,156 @@
+/* 个人中心页样式 */
+.container {
+  padding: 20rpx;
+  background-color: #F5F5F5;
+  min-height: 100vh;
+}
+
+/* 用户信息卡片 */
+.user-info-card {
+  background: white;
+  border-radius: 20rpx;
+  padding: 40rpx;
+  margin: 30rpx 0;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 5rpx 15rpx rgba(0, 0, 0, 0.05);
+}
+
+.user-avatar {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 60rpx;
+  overflow: hidden;
+  margin-right: 30rpx;
+}
+
+.avatar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.user-details {
+  flex: 1;
+}
+
+.user-name {
+  display: block;
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.user-birthdate {
+  display: block;
+  font-size: 24rpx;
+  color: #666;
+}
+
+/* 功能列表 */
+.function-list {
+  background: white;
+  border-radius: 20rpx;
+  margin: 30rpx 0;
+  overflow: hidden;
+  box-shadow: 0 5rpx 15rpx rgba(0, 0, 0, 0.05);
+}
+
+.function-item {
+  display: flex;
+  align-items: center;
+  padding: 30rpx;
+  border-bottom: 1rpx solid #F0F0F0;
+  transition: all 0.3s ease;
+}
+
+.function-item:last-child {
+  border-bottom: none;
+}
+
+.function-item:hover {
+  background-color: #F5F5F5;
+}
+
+.function-icon {
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 15rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20rpx;
+  font-size: 32rpx;
+  color: white;
+}
+
+.function-text {
+  flex: 1;
+  font-size: 28rpx;
+  color: #333;
+}
+
+.function-arrow {
+  font-size: 28rpx;
+  color: #999;
+}
+
+/* 签到统计区域 */
+.checkin-stats-section {
+  margin: 40rpx 0;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+.checkin-stats-card {
+  background: white;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  display: flex;
+  justify-content: space-around;
+  box-shadow: 0 5rpx 15rpx rgba(0, 0, 0, 0.05);
+}
+
+.checkin-stat-item {
+  flex: 1;
+  text-align: center;
+}
+
+.checkin-stat-value {
+  display: block;
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #4CAF50;
+  margin-bottom: 10rpx;
+}
+
+.checkin-stat-label {
+  display: block;
+  font-size: 24rpx;
+  color: #666;
+}
+
+/* 版本信息 */
+.version-section {
+  margin: 40rpx 0;
+  text-align: center;
+}
+
+.version-text {
+  font-size: 24rpx;
+  color: #999;
+}
+
+/* 响应式设计 */
+@media (min-width: 768px) {
+  .container {
+    max-width: 600rpx;
+    margin: 0 auto;
+  }
+}

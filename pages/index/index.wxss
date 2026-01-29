@@ -1,0 +1,144 @@
+/* 首页样式 */
+.container {
+  padding: 20rpx;
+  background-color: #F5F5F5;
+  min-height: 100vh;
+}
+
+/* 欢迎语区域 */
+.welcome-section {
+  margin: 30rpx 0;
+  text-align: center;
+}
+
+.welcome-text {
+  display: block;
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.welcome-subtext {
+  display: block;
+  font-size: 28rpx;
+  color: #666;
+}
+
+/* 签到区域 */
+.checkin-section {
+  margin: 40rpx 0;
+  display: flex;
+  justify-content: center;
+}
+
+/* 核心数据区域 */
+.stats-section {
+  margin: 40rpx 0;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+.stats-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+/* 快捷入口区域 */
+.quick-access-section {
+  margin: 40rpx 0;
+}
+
+.quick-access-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20rpx;
+}
+
+.quick-access-item {
+  background: white;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 5rpx 15rpx rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.quick-access-item:hover {
+  transform: translateY(-5rpx);
+  box-shadow: 0 8rpx 20rpx rgba(0, 0, 0, 0.1);
+}
+
+.quick-access-icon {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20rpx;
+  font-size: 48rpx;
+}
+
+.quick-access-label {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+}
+
+/* 连续签到提示 */
+.streak-section {
+  margin: 40rpx 0;
+}
+
+.streak-card {
+  background: linear-gradient(135deg, #FF5722, #FF9800);
+  border-radius: 20rpx;
+  padding: 30rpx;
+  display: flex;
+  align-items: center;
+  color: white;
+  box-shadow: 0 10rpx 20rpx rgba(255, 87, 34, 0.3);
+}
+
+.streak-icon {
+  font-size: 48rpx;
+  margin-right: 20rpx;
+}
+
+.streak-text {
+  font-size: 32rpx;
+  font-weight: bold;
+  flex: 1;
+}
+
+.streak-subtext {
+  font-size: 24rpx;
+  opacity: 0.8;
+}
+
+/* 响应式设计 */
+@media (min-width: 768px) {
+  .container {
+    max-width: 600rpx;
+    margin: 0 auto;
+  }
+  
+  .stats-grid {
+    flex-direction: row;
+  }
+  
+  .quick-access-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

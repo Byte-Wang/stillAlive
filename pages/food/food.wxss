@@ -1,0 +1,221 @@
+/* 活着就要吃饭页样式 */
+.container {
+  padding: 20rpx;
+  background-color: #F5F5F5;
+  min-height: 100vh;
+}
+
+/* 页面标题 */
+.page-header {
+  margin: 30rpx 0;
+  text-align: center;
+}
+
+.page-title {
+  display: block;
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.page-subtitle {
+  display: block;
+  font-size: 28rpx;
+  color: #666;
+}
+
+/* 刷新按钮 */
+.refresh-section {
+  display: flex;
+  justify-content: center;
+  margin: 30rpx 0;
+}
+
+.refresh-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #FF5722;
+  color: white;
+  border: none;
+  border-radius: 30rpx;
+  padding: 15rpx 40rpx;
+  font-size: 28rpx;
+  box-shadow: 0 5rpx 15rpx rgba(255, 87, 34, 0.3);
+  transition: all 0.3s ease;
+}
+
+.refresh-button:hover {
+  transform: translateY(-3rpx);
+  box-shadow: 0 8rpx 20rpx rgba(255, 87, 34, 0.4);
+}
+
+.refresh-icon {
+  margin-right: 10rpx;
+  font-size: 32rpx;
+}
+
+/* 菜品列表 */
+.food-list {
+  margin: 30rpx 0;
+  display: flex;
+  flex-direction: column;
+  gap: 30rpx;
+}
+
+/* 菜品卡片 */
+.food-card {
+  background: white;
+  border-radius: 20rpx;
+  overflow: hidden;
+  box-shadow: 0 5rpx 15rpx rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.food-card:hover {
+  transform: translateY(-5rpx);
+  box-shadow: 0 8rpx 20rpx rgba(0, 0, 0, 0.1);
+}
+
+/* 菜品图片 */
+.food-image-container {
+  width: 100%;
+  height: 300rpx;
+  overflow: hidden;
+}
+
+.food-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 菜品信息 */
+.food-info {
+  padding: 30rpx;
+}
+
+.food-name {
+  display: block;
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+/* 菜品部分 */
+.food-section {
+  margin-bottom: 20rpx;
+}
+
+.section-label {
+  display: block;
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 10rpx;
+}
+
+.section-content {
+  display: block;
+  font-size: 24rpx;
+  color: #666;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+/* 加载状态 */
+.loading-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60rpx;
+  background: white;
+  border-radius: 20rpx;
+  box-shadow: 0 5rpx 15rpx rgba(0, 0, 0, 0.05);
+}
+
+.loading-text {
+  font-size: 28rpx;
+  color: #666;
+}
+
+/* 空状态 */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80rpx;
+  background: white;
+  border-radius: 20rpx;
+  box-shadow: 0 5rpx 15rpx rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.empty-icon {
+  font-size: 80rpx;
+  margin-bottom: 20rpx;
+}
+
+.empty-text {
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 30rpx;
+}
+
+.empty-button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 30rpx;
+  padding: 15rpx 40rpx;
+  font-size: 24rpx;
+}
+
+/* 饮食小贴士 */
+.tips-section {
+  margin: 40rpx 0;
+}
+
+.tips-card {
+  background: white;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  display: flex;
+  align-items: flex-start;
+  box-shadow: 0 5rpx 15rpx rgba(0, 0, 0, 0.05);
+}
+
+.tips-icon {
+  font-size: 48rpx;
+  margin-right: 20rpx;
+}
+
+.tips-content {
+  flex: 1;
+}
+
+.tips-title {
+  display: block;
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.tips-text {
+  display: block;
+  font-size: 24rpx;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* 响应式设计 */
+@media (min-width: 768px) {
+  .container {
+    max-width: 600rpx;
+    margin: 0 auto;
+  }
+}

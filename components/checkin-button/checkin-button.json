@@ -1,0 +1,20 @@
+{
+  "component": true,
+  "usingComponents": {},
+  "properties": {
+    "isCheckedIn": {
+      "type": "Boolean",
+      "value": false
+    },
+    "lastCheckinDate": {
+      "type": "String",
+      "value": ""
+    }
+  },
+  "events": {
+    "checkin": {
+      "name": "checkin",
+      "parameters": {}
+    }
+  }
+}

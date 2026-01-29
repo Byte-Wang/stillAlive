@@ -1,0 +1,54 @@
+/* 游戏卡片组件样式 */
+.game-card {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin: 15rpx 0;
+  box-shadow: 0 5rpx 15rpx rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.game-card:hover {
+  transform: translateY(-3rpx);
+  box-shadow: 0 8rpx 20rpx rgba(0, 0, 0, 0.1);
+}
+
+.game-icon {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 15rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 25rpx;
+  font-size: 36rpx;
+  color: white;
+  font-weight: bold;
+}
+
+.game-info {
+  flex: 1;
+}
+
+.game-name {
+  display: block;
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8rpx;
+}
+
+.game-desc {
+  display: block;
+  font-size: 24rpx;
+  color: #666;
+}
+
+.game-arrow {
+  font-size: 32rpx;
+  color: #999;
+  margin-left: 15rpx;
+}

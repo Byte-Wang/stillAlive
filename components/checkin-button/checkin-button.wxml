@@ -1,0 +1,19 @@
+<view class="checkin-button-container">
+  <button 
+    class="checkin-button" 
+    bindtap="handleCheckin" 
+    disabled="{{isCheckedIn}}"
+  >
+    <view class="button-content">
+      <text class="button-text">{{isCheckedIn ? '已签到' : '签到'}}</text>
+      <text class="button-subtext">{{isCheckedIn ? '今天已完成打卡' : '确认存活'}}</text>
+    </view>
+    <view class="button-icon">
+      <text wx:if="!isCheckedIn">+</text>
+      <text wx:else>✓</text>
+    </view>
+  </button>
+  <view class="last-checkin-info" wx:if="lastCheckinDate">
+    上次签到：{{lastCheckinDesc}}
+  </view>
+</view>

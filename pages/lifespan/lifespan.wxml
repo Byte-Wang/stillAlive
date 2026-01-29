@@ -1,0 +1,80 @@
+<navigation-bar title="寿命详情" back="{{true}}" color="black" background="#FFF"></navigation-bar>
+<scroll-view class="scrollarea" scroll-y type="list">
+  <view class="container">
+    <!-- 寿命概览卡片 -->
+    <view class="overview-card">
+      <view class="overview-header">
+        <text class="overview-title">生命概览</text>
+      </view>
+      <view class="overview-stats">
+        <view class="overview-stat-item">
+          <text class="overview-stat-value">{{livedDays}}</text>
+          <text class="overview-stat-label">已活天数</text>
+        </view>
+        <view class="overview-stat-item">
+          <text class="overview-stat-value">{{age}}</text>
+          <text class="overview-stat-label">当前年龄</text>
+        </view>
+        <view class="overview-stat-item">
+          <text class="overview-stat-value">{{remainingDays}}</text>
+          <text class="overview-stat-label">剩余预期</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 全国用户对比 -->
+    <view class="comparison-section">
+      <text class="section-title">全国用户对比</text>
+      <view class="comparison-card">
+        <view class="comparison-info">
+          <text class="comparison-value">{{lifespanPercentage}}%</text>
+          <text class="comparison-label">击败全国用户</text>
+        </view>
+        <view class="comparison-chart">
+          <view class="comparison-bar">
+            <view class="comparison-progress" style="width: {{lifespanPercentage}}%; background-color: #4CAF50;"></view>
+          </view>
+          <view class="comparison-markers">
+            <text class="marker">0%</text>
+            <text class="marker">50%</text>
+            <text class="marker">100%</text>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 历史著名人物对比 -->
+    <view class="celebrities-section">
+      <text class="section-title">历史著名人物对比</text>
+      <view class="celebrities-list">
+        <view wx:for="{{celebrities}}" wx:key="{{item.id}}" class="celebrity-card">
+          <view class="celebrity-header">
+            <text class="celebrity-name">{{item.name}}</text>
+            <text class="celebrity-lifespan">{{item.lifespan}}岁</text>
+          </view>
+          <view class="celebrity-description">
+            {{item.description}}
+          </view>
+          <view class="celebrity-compare">
+            <text class="compare-text">你已超越 {{item.name}}</text>
+            <text class="compare-icon">🏆</text>
+          </view>
+        </view>
+        <view wx:if="celebrities.length === 0" class="empty-state">
+          <text class="empty-text">暂无历史著名人物数据</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 寿命小贴士 -->
+    <view class="tips-section">
+      <text class="section-title">寿命小贴士</text>
+      <view class="tips-card">
+        <text class="tips-icon">💡</text>
+        <view class="tips-content">
+          <text class="tips-text">保持健康的生活方式，定期锻炼，均衡饮食，充足睡眠，有助于延长寿命。</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</scroll-view>

@@ -1,0 +1,228 @@
+/* 寿命详情页样式 */
+.container {
+  padding: 20rpx;
+  background-color: #F5F5F5;
+  min-height: 100vh;
+}
+
+/* 寿命概览卡片 */
+.overview-card {
+  background: white;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin: 20rpx 0;
+  box-shadow: 0 5rpx 15rpx rgba(0, 0, 0, 0.05);
+}
+
+.overview-header {
+  margin-bottom: 30rpx;
+}
+
+.overview-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.overview-stats {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.overview-stat-item {
+  flex: 1;
+}
+
+.overview-stat-value {
+  display: block;
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #4CAF50;
+  margin-bottom: 10rpx;
+}
+
+.overview-stat-label {
+  display: block;
+  font-size: 24rpx;
+  color: #666;
+}
+
+/* 通用区域样式 */
+.comparison-section,
+.celebrities-section,
+.tips-section {
+  margin: 40rpx 0;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+/* 全国用户对比卡片 */
+.comparison-card {
+  background: white;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  box-shadow: 0 5rpx 15rpx rgba(0, 0, 0, 0.05);
+}
+
+.comparison-info {
+  margin-bottom: 30rpx;
+  text-align: center;
+}
+
+.comparison-value {
+  display: block;
+  font-size: 64rpx;
+  font-weight: bold;
+  color: #FF9800;
+  margin-bottom: 10rpx;
+}
+
+.comparison-label {
+  display: block;
+  font-size: 28rpx;
+  color: #666;
+}
+
+.comparison-chart {
+  margin-top: 20rpx;
+}
+
+.comparison-bar {
+  height: 30rpx;
+  background-color: #E0E0E0;
+  border-radius: 15rpx;
+  overflow: hidden;
+  margin-bottom: 10rpx;
+}
+
+.comparison-progress {
+  height: 100%;
+  border-radius: 15rpx;
+  transition: width 1s ease-in-out;
+}
+
+.comparison-markers {
+  display: flex;
+  justify-content: space-between;
+  font-size: 20rpx;
+  color: #999;
+}
+
+/* 历史著名人物列表 */
+.celebrities-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.celebrity-card {
+  background: white;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  box-shadow: 0 5rpx 15rpx rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.celebrity-card:hover {
+  transform: translateY(-3rpx);
+  box-shadow: 0 8rpx 20rpx rgba(0, 0, 0, 0.1);
+}
+
+.celebrity-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15rpx;
+}
+
+.celebrity-name {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.celebrity-lifespan {
+  font-size: 24rpx;
+  color: #666;
+  background-color: #F5F5F5;
+  padding: 5rpx 15rpx;
+  border-radius: 15rpx;
+}
+
+.celebrity-description {
+  font-size: 24rpx;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 20rpx;
+}
+
+.celebrity-compare {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 15rpx;
+  border-top: 1rpx solid #E0E0E0;
+}
+
+.compare-text {
+  font-size: 24rpx;
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+.compare-icon {
+  font-size: 32rpx;
+}
+
+/* 空状态 */
+.empty-state {
+  background: white;
+  border-radius: 20rpx;
+  padding: 60rpx;
+  text-align: center;
+  box-shadow: 0 5rpx 15rpx rgba(0, 0, 0, 0.05);
+}
+
+.empty-text {
+  font-size: 28rpx;
+  color: #999;
+}
+
+/* 寿命小贴士 */
+.tips-card {
+  background: white;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  display: flex;
+  align-items: flex-start;
+  box-shadow: 0 5rpx 15rpx rgba(0, 0, 0, 0.05);
+}
+
+.tips-icon {
+  font-size: 48rpx;
+  margin-right: 20rpx;
+}
+
+.tips-content {
+  flex: 1;
+}
+
+.tips-text {
+  font-size: 24rpx;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* 响应式设计 */
+@media (min-width: 768px) {
+  .container {
+    max-width: 600rpx;
+    margin: 0 auto;
+  }
+}

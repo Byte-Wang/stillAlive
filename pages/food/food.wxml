@@ -1,0 +1,67 @@
+<navigation-bar title="活着就要吃饭" back="{{true}}" color="black" background="#FFF"></navigation-bar>
+<scroll-view class="scrollarea" scroll-y type="list">
+  <view class="container">
+    <!-- 页面标题 -->
+    <view class="page-header">
+      <text class="page-title">今日推荐</text>
+      <text class="page-subtitle">活着就要好好吃饭哦！</text>
+    </view>
+
+    <!-- 刷新按钮 -->
+    <view class="refresh-section">
+      <button class="refresh-button" bindtap="refreshFood">
+        <text class="refresh-icon">🔄</text>
+        <text class="refresh-text">换一批</text>
+      </button>
+    </view>
+
+    <!-- 菜品列表 -->
+    <view class="food-list">
+      <view wx:for="{{foodList}}" wx:key="{{item.id}}" class="food-card">
+        <view class="food-image-container">
+          <image class="food-image" src="{{item.imageUrl}}" mode="aspectFill"></image>
+        </view>
+        <view class="food-info">
+          <text class="food-name">{{item.name}}</text>
+          
+          <!-- 食材清单 -->
+          <view class="food-section">
+            <text class="section-label">食材：</text>
+            <text class="section-content">{{item.ingredients}}</text>
+          </view>
+          
+          <!-- 制作步骤 -->
+          <view class="food-section">
+            <text class="section-label">做法：</text>
+            <text class="section-content">{{item.steps}}</text>
+          </view>
+        </view>
+      </view>
+      
+      <!-- 加载状态 -->
+      <view wx:if="loading" class="loading-state">
+        <text class="loading-text">正在加载菜品...</text>
+      </view>
+      
+      <!-- 空状态 -->
+      <view wx:if="!loading && foodList.length === 0" class="empty-state">
+        <text class="empty-icon">🍜</text>
+        <text class="empty-text">暂无推荐菜品</text>
+        <button class="empty-button" bindtap="refreshFood">
+          重新加载
+        </button>
+      </view>
+    </view>
+
+    <!-- 饮食小贴士 -->
+    <view class="tips-section">
+      <view class="tips-card">
+        <text class="tips-icon">🍎</text>
+        <view class="tips-content">
+          <text class="tips-title">饮食小贴士</text>
+          <text class="tips-text">均衡饮食，多吃蔬菜水果，适量摄入蛋白质和碳水化合物，保持健康的生活方式。</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</scroll-view>

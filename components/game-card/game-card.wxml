@@ -1,0 +1,12 @@
+<view class="game-card" bindtap="handleGameTap">
+  <view class="game-icon" style="background-color: {{bgColor}}">
+    <text>{{icon}}</text>
+  </view>
+  <view class="game-info">
+    <text class="game-name">{{name}}</text>
+    <text class="game-desc">{{description}}</text>
+  </view>
+  <view class="game-arrow">
+    <text>→</text>
+  </view>
+</view>

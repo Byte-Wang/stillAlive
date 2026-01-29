@@ -1,0 +1,78 @@
+<navigation-bar title="活着么" back="{{false}}" color="black" background="#FFF"></navigation-bar>
+<scroll-view class="scrollarea" scroll-y type="list">
+  <view class="container">
+    <!-- 欢迎语 -->
+    <view class="welcome-section">
+      <text class="welcome-text">嗨，{{userInfo.nickname || '朋友'}}</text>
+      <text class="welcome-subtext">今天也要好好活着哦！</text>
+    </view>
+
+    <!-- 签到区域 -->
+    <view class="checkin-section">
+      <checkin-button 
+        is-checked-in="{{checkinStatus.hasCheckedInToday}}" 
+        last-checkin-date="{{userInfo.lastCheckinDate}}"
+        bind:checkin="handleCheckin"
+      ></checkin-button>
+    </view>
+
+    <!-- 核心数据区域 -->
+    <view class="stats-section">
+      <text class="section-title">生命数据</text>
+      <view class="stats-grid">
+        <stat-card 
+          icon="📅" 
+          icon-color="#4CAF50" 
+          value="{{livedDays}}天" 
+          label="已活天数"
+        ></stat-card>
+        <stat-card 
+          icon="🏆" 
+          icon-color="#FF9800" 
+          value="{{lifespanPercentage}}%" 
+          label="击败全国用户"
+        ></stat-card>
+      </view>
+    </view>
+
+    <!-- 快捷入口区域 -->
+    <view class="quick-access-section">
+      <text class="section-title">探索更多</text>
+      <view class="quick-access-grid">
+        <view class="quick-access-item" bindtap="navigateToLifespan">
+          <view class="quick-access-icon" style="background-color: #2196F3;">
+            <text>👑</text>
+          </view>
+          <text class="quick-access-label">寿命详情</text>
+        </view>
+        <view class="quick-access-item" bindtap="navigateToFood">
+          <view class="quick-access-icon" style="background-color: #FF5722;">
+            <text>🍜</text>
+          </view>
+          <text class="quick-access-label">活着就要吃饭</text>
+        </view>
+        <view class="quick-access-item" bindtap="navigateToGames">
+          <view class="quick-access-icon" style="background-color: #9C27B0;">
+            <text>🎮</text>
+          </view>
+          <text class="quick-access-label">活着就打游戏</text>
+        </view>
+        <view class="quick-access-item" bindtap="navigateToProfile">
+          <view class="quick-access-icon" style="background-color: #607D8B;">
+            <text>👤</text>
+          </view>
+          <text class="quick-access-label">个人中心</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 连续签到提示 -->
+    <view class="streak-section" wx:if="userInfo.consecutiveDays > 0">
+      <view class="streak-card">
+        <text class="streak-icon">🔥</text>
+        <text class="streak-text">连续签到 {{userInfo.consecutiveDays}} 天</text>
+        <text class="streak-subtext">加油，保持活力！</text>
+      </view>
+    </view>
+  </view>
+</scroll-view>

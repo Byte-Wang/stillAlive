@@ -1,0 +1,9 @@
+<view class="stat-card">
+  <view class="stat-icon" style="background-color: {{iconColor}}">
+    <text>{{icon}}</text>
+  </view>
+  <view class="stat-content">
+    <text class="stat-value">{{value}}</text>
+    <text class="stat-label">{{label}}</text>
+  </view>
+</view>
